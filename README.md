@@ -69,6 +69,31 @@ the data integration phase.
 - Confirmed zero missing values in the filtered rental dataset
   and selected income values.
 
+Notebook:
+
+- `notebooks/01_Data_Understanding.ipynb`
+
+##  Data Cleaning and Validation
+
+- Filtered relevant county-level rental and disposable income data.
+- Removed unnecessary columns.
+- Standardised column and county names.
+- Performed feature engineering by extracting year and quarter number.
+- Validated data types, missing values, duplicate rows and composite keys.
+- Verified positive numerical values and geographical consistency.
+- Exported cleaned datasets for further analysis.
+
+Processed datasets:
+
+- `data/processed/ireland_rent_cleaned.csv`
+- `data/processed/ireland_income_cleaned.csv`
+
+Notebook:
+
+- `notebooks/02_Data_cleaning _and_validation.ipynb.ipynb`
+
+
+
 ## Methodology Note
 
 Disposable income per person will be used as a regional
@@ -79,4 +104,18 @@ rental burden.
 
 Sharyu Tilekar
 
+## Data Attribution and Licence
 
+- Rental Data: Residential Tenancies Board (RTB), RIQ02.
+  https://data.gov.ie/dataset/riq02-rtb-average-monthly-rent-report
+
+- Income Data: Central Statistics Office (CSO), RAA02.
+  https://data.cso.ie/table/RAA02
+
+Both datasets are licensed under Creative Commons
+Attribution 4.0 International (CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
+
+Data is selected, filtered and processed for this
+educational analytics project.
