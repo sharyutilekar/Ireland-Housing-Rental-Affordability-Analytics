@@ -83,6 +83,20 @@ Notebook:
 - Verified positive numerical values and geographical consistency.
 - Exported cleaned datasets for further analysis.
 
+Final Dataset Summary
+
+| Parameter | Rental Dataset | Income Dataset |
+|---|---:|---:|
+| Total Records | 1,898 | 675 |
+| Total Columns | 5 | 3 |
+| Unique Counties | 26 | 26 + Ireland |
+| Year Range | 2007–2025 | 2000–2024 |
+| Missing Values | 0 | 0 |
+| Duplicate Rows | 0 | 0 |
+| Duplicate Keys | 0 | 0 |
+| Zero or Negative Values | 0 | 0 |
+| Validation Status | Passed | Passed |
+
 Processed datasets:
 
 - `data/processed/ireland_rent_cleaned.csv`
@@ -90,7 +104,7 @@ Processed datasets:
 
 Notebook:
 
-- `notebooks/02_Data_cleaning _and_validation.ipynb.ipynb`
+- `notebooks/02_Data_cleaning _and_validation.ipynb`
 
 
 
